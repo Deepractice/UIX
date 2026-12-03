@@ -20,6 +20,12 @@
   </p>
 </div>
 
+This project is no longer maintained and the repository is archived.
+
+UIX converted output from different AI backends into one message format. The protocols it sat between have since stabilized, so that middle layer is no longer needed. Use [AG-UI](https://github.com/ag-ui-protocol/ag-ui) for agent events, [A2UI 1.0](https://github.com/a2ui-project/a2ui) for agent-generated interfaces, and [MCP Apps](https://github.com/modelcontextprotocol/ext-apps) for apps inside AI clients.
+
+`@uix-ai/adapter-a2ui` targets the v0.10 draft and does not support the full A2UI 1.0 protocol. The [lucid-ui](skills/lucid-ui/SKILL.md) skill is a single Markdown file with no dependency on these packages, so you can still copy it and use it on its own.
+
 ---
 
 ## What UIX Is (and What It Is Not)
@@ -159,7 +165,7 @@ pending → streaming → ready → running → success
 | `@uix-ai/adapter-vercel` | Vercel AI SDK 4.x / 6.x | ✅ v0.0.2 |
 | `@uix-ai/adapter-agui` | AG-UI protocol (CopilotKit) | 🚧 Alpha |
 | `@uix-ai/adapter-a2ui` | A2UI protocol (Google) | 🧪 Experimental |
-| `@uix-ai/adapter-agentx` | AgentX Presentation | 🔜 Planned |
+| `@uix-ai/adapter-agentx` | AgentX Presentation | ✅ v0.1.0 |
 
 ### Reference Renderers (optional)
 
@@ -325,7 +331,7 @@ UIX provides AI-readable design rules that work with any AI coding tool. No npm 
 - [x] AG-UI protocol adapter (`@uix-ai/adapter-agui`)
 - [x] A2UI protocol adapter (`@uix-ai/adapter-a2ui`, experimental)
 
-### Phase 3: Ecosystem Integration (current)
+### Phase 3: Ecosystem Integration
 - [x] AgentX adapter (`@uix-ai/adapter-agentx`)
 - [ ] assistant-ui integration guide
 - [ ] IR validation CLI tool

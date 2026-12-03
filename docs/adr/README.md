@@ -24,12 +24,12 @@ ADR 是记录重要架构决策的轻量级文档。每个 ADR 描述一个决�
 
 | ADR | 标题 | 状态 | 日期 |
 |-----|------|------|------|
-| [ADR-0001](./0001-enterprise-grade-ui-infrastructure.md) | AI-to-UI 协议层定位 | accepted (v2) | 2024-12-21 |
-| [ADR-0002](./0002-defer-protocol-selection.md) | UIX IR 协议策略 | accepted | 2024-12-21 |
-| [ADR-0003](./0003-web-first-strategy.md) | Web 优先策略 | accepted | 2024-12-21 |
-| [ADR-0004](./0004-no-dark-mode.md) | 无暗色模式设计原则 | accepted | 2024-12-21 |
-| [ADR-0005](./0005-streaming-renderer-architecture.md) | 流式渲染器架构 | accepted | 2024-12-21 |
-| [ADR-0006](./0006-lucid-ir-specification.md) | UIX IR 规范定义 | accepted | 2024-12-21 |
+| [ADR-0001](./0001-enterprise-grade-ui-infrastructure.md) | AI-to-UI 协议层定位 | accepted (v2) | 2025-12-21 |
+| [ADR-0002](./0002-defer-protocol-selection.md) | UIX IR 协议策略 | accepted | 2025-12-21 |
+| [ADR-0003](./0003-web-first-strategy.md) | Web 优先策略 | accepted | 2025-12-21 |
+| [ADR-0004](./0004-no-dark-mode.md) | 无暗色模式设计原则 | accepted | 2025-12-21 |
+| [ADR-0005](./0005-streaming-renderer-architecture.md) | 流式渲染器架构 | accepted | 2025-12-21 |
+| [ADR-0006](./0006-lucid-ir-specification.md) | UIX IR 规范定义 | accepted | 2025-12-21 |
 
 ## 核心决策关系
 

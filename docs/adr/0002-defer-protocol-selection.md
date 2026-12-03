@@ -6,7 +6,7 @@ Accepted (Updated)
 
 ## 日期
 
-2024-12-21 (Updated)
+2025-12-21 (Updated)
 
 ## 背景
 

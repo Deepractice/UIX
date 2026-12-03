@@ -2,7 +2,7 @@
 
 Adapter to convert [Google A2UI](https://github.com/google/A2UI) protocol payloads to UIX Lucid IR format.
 
-> **Experimental.** A2UI is an early-stage protocol and its specification may change. This adapter tracks the latest available version (`v0.10`).
+> **Unmaintained.** This adapter was written for the A2UI `v0.10` draft and does not support the full A2UI 1.0 protocol.
 
 ## Install
 

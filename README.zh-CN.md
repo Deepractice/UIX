@@ -20,6 +20,12 @@
   </p>
 </div>
 
+本项目已停止维护，仓库已归档。
+
+UIX 原本是把各家 AI 后端的输出转成同一种消息格式。现在这几家协议自己稳定下来了，中间这层用不上了：Agent 事件流用 [AG-UI](https://github.com/ag-ui-protocol/ag-ui)，Agent 生成界面用 [A2UI 1.0](https://github.com/a2ui-project/a2ui)，嵌进 AI 客户端的应用用 [MCP Apps](https://github.com/modelcontextprotocol/ext-apps)。
+
+`@uix-ai/adapter-a2ui` 按 v0.10 草案编写，对 A2UI 1.0 的支持不完整。[lucid-ui](skills/lucid-ui/SKILL.md) 这个 skill 就是一个 Markdown 文件，不依赖这些包，可以直接复制来用。
+
 ---
 
 ## UIX 是什么（以及不是什么）
@@ -159,7 +165,7 @@ pending → streaming → ready → running → success
 | `@uix-ai/adapter-vercel` | Vercel AI SDK 4.x / 6.x | ✅ v0.0.2 |
 | `@uix-ai/adapter-agui` | AG-UI 协议 (CopilotKit) | 🚧 Alpha |
 | `@uix-ai/adapter-a2ui` | A2UI 协议 (Google) | 🧪 实验性 |
-| `@uix-ai/adapter-agentx` | AgentX Presentation | 🔜 计划中 |
+| `@uix-ai/adapter-agentx` | AgentX Presentation | ✅ v0.1.0 |
 
 ### 参考渲染器（可选）
 
@@ -325,7 +331,7 @@ UIX 提供 AI 可读的设计规则（Skills），适用于任何 AI 编程工�
 - [x] AG-UI 协议适配器（`@uix-ai/adapter-agui`）
 - [x] A2UI 协议适配器（`@uix-ai/adapter-a2ui`，实验性）
 
-### 第三阶段：生态集成（进行中）
+### 第三阶段：生态集成
 - [x] AgentX 适配器（`@uix-ai/adapter-agentx`）
 - [ ] assistant-ui 集成指南
 - [ ] IR 校验 CLI 工具
