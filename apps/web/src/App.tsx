@@ -706,6 +706,17 @@ function AppContent() {
             {/* Hero Section */}
             <section className={`py-16 sm:py-24 ${isDark ? 'bg-gradient-to-b from-gray-950 via-gray-900 to-gray-950' : 'bg-gradient-to-b from-white via-gray-50 to-white'}`}>
               <div className="max-w-5xl mx-auto px-4 lg:px-6 text-center">
+                <p className={`mb-8 inline-block px-4 py-1.5 rounded-full border text-sm ${isDark ? 'border-white/15 text-white/60' : 'border-gray-200 text-gray-600'}`}>
+                  UIX is archived. This page stays up as a record of the project.{' '}
+                  <a
+                    href="https://github.com/Deepractice/UIX#readme"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={`underline underline-offset-2 ${isDark ? 'hover:text-white' : 'hover:text-gray-900'}`}
+                  >
+                    Read why
+                  </a>
+                </p>
                 <h1 className={`text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight leading-[1.1] ${isDark ? 'text-white' : 'text-gray-900'}`}>
                   The Last Mile
                   <br />
